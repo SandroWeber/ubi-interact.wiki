@@ -1,2 +1,6 @@
-![Ubi-Interact Logo](https://github.com/SandroWeber/ubi-interact/blob/main/ubii-logo.png =400x)
+<img src="https://github.com/SandroWeber/ubi-interact/blob/main/ubii-logo.png" alt="Ubi-Interact Logo" width="400"/>
+
 Welcome to the Ubi-Interact wiki!
+
+Ubi-Interact is a framework for developing distributed and reactive applications.
+Its capabilities for distributed computing are also continuously improving. :)
