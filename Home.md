@@ -1,2 +1,2 @@
 Welcome to the Ubi-Interact wiki!
-![](https://wiki.tum.de/download/attachments/71313835/ubii-logo.png?version=1&modificationDate=1562839455573&api=v2)
+![](https://nextcloud.in.tum.de/index.php/core/preview?fileId=6090119&x=1920&y=1080&a=true)
