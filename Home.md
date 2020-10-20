@@ -1,4 +1,4 @@
-<img src="https://github.com/SandroWeber/ubi-interact/blob/main/ubii-logo.png" alt="Ubi-Interact Logo" width="400"/>
+<img src="https://github.com/SandroWeber/ubi-interact/blob/main/media/images/ubii-logo.png" alt="Ubi-Interact Logo" width="400"/>
 
 Welcome to the Ubi-Interact wiki!
 
