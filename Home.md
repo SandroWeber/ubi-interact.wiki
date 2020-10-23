@@ -6,3 +6,5 @@ Ubi-Interact is a framework for developing distributed and reactive applications
 Its capabilities for distributed computing are also continuously improving. :)
 
 Get an [Overview](Overview)
+
+Get started with the [Installation](Installation)
