@@ -8,3 +8,5 @@ Its capabilities for distributed computing are also continuously improving. :)
 Get an [Overview](Overview)
 
 Get started with the [Installation](Installation)
+
+Further questions? Please email me at webers@in.tum.de
