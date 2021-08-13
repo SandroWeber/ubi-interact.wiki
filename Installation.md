@@ -1,6 +1,6 @@
 ### Prerequisits
 
-* Install Node.js v14.15.4 (https://nodejs.org/en/download/). Older LTS version v10.16 works too, just don't try v12.19 LTS as it has conflicts with newer tensorflowjs versions.
+* Install Node.js v14.X (https://nodejs.org/en/download/). Older LTS version v10.16 works too, just don't try v12.19 LTS as it has conflicts with newer tensorflowjs versions.
 
 ### Master Node
 
