@@ -1,5 +1,3 @@
-## Requests
-
 This is an overview of requests to the master node currently available in _develop_ and expected request and response formats. 
 You can make requests using the ZMQ-Service or the REST-Server.
 When starting the master node, you can see the respective ports
