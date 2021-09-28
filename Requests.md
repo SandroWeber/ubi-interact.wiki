@@ -2,8 +2,8 @@
 
 This is an overview of requests to the master node currently available in _develop_ and expected request and response formats. 
 
-| Endpoint      | Request Message Format | Response Message Format | 
-| ------------- | ---------------------- | ----------------------- |
+| Endpoint / Topic | Request Message Format | Response Message Format | 
+| ---------------- | ---------------------- | ----------------------- |
 | /services/topic_subscription | ubii.services.request.TopicSubscription | ubii.general.Success | ubii.general.Error
 | /services/server_configuration |  No Message  | ubii.servers.Server
 | /services/topic_list |  No Message  | ubii.dataStructure.StringList
