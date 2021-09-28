@@ -1,6 +1,6 @@
 ## Requests
 
-This is an overview of currenty available requests to the master node and
+This is an overview of currenty available important requests to the master node and
 expected request and response formats. 
 
 | Endpoint      | Request Message Format | Response Message Format | 
