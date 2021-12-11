@@ -11,6 +11,8 @@ REST-Server | ready | POST service route http://*:8102/services
 
 When you use the REST Server, append the topic from the table to the url, e.g. `http://127.0.0.1:8102/services/service_list`. When you use ZMQ, publish as subtopics of `services` e.g. `services/service_list`.
 
+Requests marked as "Returns Error" can also reply with a `ubii.general.Error` containing additional information.
+
 | Endpoint / Topic | Request Message Format | Response Message Format | Returns Error |
 | ---------------- | ---------------------- | ----------------------- | ------------- |
 |topic_subscription|ubii.services.request.TopicSubscription|ubii.general.Success|:heavy_check_mark:|
