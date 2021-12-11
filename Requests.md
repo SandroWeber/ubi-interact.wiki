@@ -24,7 +24,7 @@ Requests marked as "Returns Error" can also reply with a `ubii.general.Error` co
 |client/get_list|NoMessage|ubii.clients.ClientList|:heavy_check_mark:|
 |device/registration|ubii.devices.Device|ubii.devices.Device|:heavy_check_mark:|
 |device/deregistration|ubii.devices.Device|ubii.general.Success|:heavy_check_mark:|
-|device/get_lis|NoMessage|ubii.devices.DeviceList|:heavy_check_mark:|
+|device/get_list|NoMessage|ubii.devices.DeviceList|:heavy_check_mark:|
 |processing_module/database/get|ubii.processing.ProcessingModule|ubii.processing.ProcessingModuleList|:heavy_check_mark:|
 |processing_module/database/get_list|NoMessage|ubii.processing.ProcessingModuleList|:heavy_check_mark:|
 |processing_module/runtime/add|ubii.processing.ProcessingModuleList|ubii.general.Success|:heavy_check_mark:|
