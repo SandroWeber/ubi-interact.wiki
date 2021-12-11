@@ -11,31 +11,29 @@ REST-Server | ready | POST service route http://*:8102/services
 
 When you use the REST Server, append the topic from the table to the url, e.g. `http://127.0.0.1:8102/services/service_list`. When you use ZMQ, publish as subtopics of `services` e.g. `services/service_list`.
 
-Requests marked as "Returns Error" can also reply with a `ubii.general.Error` containing additional information.
-
 | Endpoint / Topic | Request Message Format | Response Message Format | Returns Error |
 | ---------------- | ---------------------- | ----------------------- | ------------- |
-|topic_subscription|ubii.services.request.TopicSubscription|ubii.general.Success|:heavy_check_mark:|
-|server_configuration|NoMessage|ubii.servers.Server|:x:|
-|topic_list|NoMessage|ubii.dataStructure.StringList|:x:|
-|service_list|NoMessage|ubii.services.ServiceList|:x:|
-|client/registration/registration|ubii.clients.Client|ubii.clients.Client|:heavy_check_mark:|
-|client/deregistration/deregistration|ubii.clients.Client|ubii.general.Success|:heavy_check_mark:|
-|client/get_list/get_list|NoMessage|ubii.clients.ClientList|:heavy_check_mark:|
-|device/registration/registration|ubii.devices.Device|ubii.devices.Device|:heavy_check_mark:|
-|device/deregistration/deregistration|ubii.devices.Device|ubii.general.Success|:heavy_check_mark:|
-|device/get_list/get_list|NoMessage|ubii.devices.DeviceList|:heavy_check_mark:|
-|processing_module/database/get/database/get|ubii.processing.ProcessingModule|ubii.processing.ProcessingModuleList|:heavy_check_mark:|
-|processing_module/database/get_list/database/get_list|NoMessage|ubii.processing.ProcessingModuleList|:heavy_check_mark:|
-|processing_module/runtime/add/runtime/add|ubii.processing.ProcessingModuleList|ubii.general.Success|:heavy_check_mark:|
-|processing_module/runtime/remove/runtime/remove|ubii.processing.ProcessingModuleList|ubii.general.Success|:heavy_check_mark:|
-|session/database/delete/database/delete|ubii.sessions.Session|ubii.general.Success|:heavy_check_mark:|
-|session/database/get_list/database/get_list|NoMessage|ubii.sessions.SessionList|:heavy_check_mark:|
-|session/database/get/database/get|ubii.sessions.Session|ubii.sessions.Session|:heavy_check_mark:|
-|session/runtime/get_list/runtime/get_list|NoMessage|ubii.sessions.SessionList|:heavy_check_mark:|
-|session/runtime/get/runtime/get|ubii.sessions.Session|ubii.sessions.Session|:heavy_check_mark:|
-|session/runtime/add/runtime/add|ubii.sessions.Session|ubii.sessions.Session|:heavy_check_mark:|
-|session/database/save/database/save|ubii.sessions.Session,ubii.sessions.SessionList|ubii.sessions.SessionList|:heavy_check_mark:|
-|session/runtime/start/runtime/start|ubii.sessions.Session|ubii.sessions.Session|:heavy_check_mark:|
-|session/runtime/stop/runtime/stop|ubii.sessions.Session|ubii.general.Success|:heavy_check_mark:|
-|latency_clients_list|NoMessage|ubii.clients.ClientList|:x:|
+|topic_subscription|ubii.services.request.TopicSubscription|ubii.general.Success,ubii.general.Error|
+|server_configuration|NoMessage|ubii.servers.Server|
+|topic_list|NoMessage|ubii.dataStructure.StringList|
+|service_list|NoMessage|ubii.services.ServiceList|
+|client/registration|ubii.clients.Client|ubii.clients.Client,ubii.general.Error|
+|client/deregistration|ubii.clients.Client|ubii.general.Success,ubii.general.Error|
+|client/get_list|NoMessage|ubii.clients.ClientList,ubii.general.Error|
+|device/registration|ubii.devices.Device|ubii.devices.Device,ubii.general.Error|
+|device/deregistration|ubii.devices.Device|ubii.general.Success,ubii.general.Error|
+|device/get_lis|NoMessage|ubii.devices.DeviceList,ubii.general.Error|
+|processing_module/database/get|ubii.processing.ProcessingModule|ubii.processing.ProcessingModuleList,ubii.general.Error|
+|processing_module/database/get_list|NoMessage|ubii.processing.ProcessingModuleList,ubii.general.Error|
+|processing_module/runtime/add/|ubii.processing.ProcessingModuleList|ubii.general.Success,ubii.general.Error|
+|processing_module/runtime/remove|ubii.processing.ProcessingModuleList|ubii.general.Success,ubii.general.Error|
+|session/database/delete/|ubii.sessions.Session|ubii.general.Success,ubii.general.Error|
+|session/database/get_list|NoMessage|ubii.sessions.SessionList,ubii.general.Error|
+|session/database/get/|ubii.sessions.Session|ubii.sessions.Session,ubii.general.Error|
+|session/runtime/get_list|NoMessage|ubii.sessions.SessionList,ubii.general.Error|
+|session/runtime/get/|ubii.sessions.Session|ubii.sessions.Session,ubii.general.Error|
+|session/runtime/add/|ubii.sessions.Session|ubii.sessions.Session,ubii.general.Error|
+|session/database/save/|ubii.sessions.Session,ubii.sessions.SessionList|ubii.sessions.SessionList,ubii.general.Error|
+|session/runtime/start/|ubii.sessions.Session|ubii.sessions.Session,ubii.general.Error|
+|session/runtime/stop/|ubii.sessions.Session|ubii.general.Success,ubii.general.Error|
+|latency_clients_list|NoMessage|ubii.clients.ClientList|
