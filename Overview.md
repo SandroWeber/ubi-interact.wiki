@@ -1,3 +1,8 @@
+## Publication
+
+Ubi-Interact: A modular approach to connecting
+systems (https://eprints.eudl.eu/id/eprint/4817/1/eai.14-7-2021.170291.pdf)
+
 ## General
 
 Ubi-Interact aims to provide all the utilities you need to develop applications distributed over many devices, systems & processes - bringing all of them together by handling data communication, analyzation and transformation between them.
