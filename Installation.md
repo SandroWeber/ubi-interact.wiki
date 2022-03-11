@@ -11,3 +11,4 @@
 * Web: https://github.com/SandroWeber/ubii-node-webbrowser
 * Unity3D: https://github.com/SandroWeber/ubii-node-unity3D
 * NodeJS: https://github.com/SandroWeber/ubii-node-nodejs
+* Python: https://github.com/SandroWeber/ubii-node-python
